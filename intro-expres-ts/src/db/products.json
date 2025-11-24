@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "name": "Indomie Goreng 125gr",
+    "price": 3000,
+    "stocks": 1000,
+    "units": "BOX"
+  },
+  {
+    "name": "Chocolatos Wafer 15gr",
+    "price": 1500,
+    "stocks": 5000,
+    "unit": "BOX"
+  }
+]
